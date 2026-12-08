@@ -184,6 +184,11 @@ nav a:active{transform:translateY(2px);box-shadow:0 1px 0 #06125a}
  .top .brand{width:100%;justify-content:center}
  .top .btn.call{width:100%;min-height:50px;font-size:20px;padding:8px 12px;background:var(--yel)!important;box-shadow:0 3px 0 #c9a800}
 }
+/* back to main menu buttons */
+.tohome-row{display:flex;justify-content:center;margin-top:36px}
+.btn.tohome{background:var(--deep);color:#fff;border:3px solid #fff;box-shadow:0 4px 0 #06125a,0 8px 18px #0004;font-size:18px}
+.btn.tohome:hover{background:var(--royal)}
+@media(max-width:600px){.btn.tohome{width:100%}}
 /* "Don't see your town?" callout */
 .ask{max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;background:#fff;border:4px solid var(--yel);border-radius:24px;padding:16px 20px;font-size:20px;line-height:1.35;box-shadow:0 8px 24px #0a1f8625}
 .ask b{font:800 22px/1.2 Montserrat,sans-serif;color:var(--deep)}
@@ -269,6 +274,7 @@ nav a:active{transform:translateY(2px);box-shadow:0 1px 0 #06125a}
   <h2 class="bn" style="margin-top:56px">Deep Cleaning Prices</h2>
   <div class="prices" id="prices"></div>
   <p><b>Have a different setup?</b> Call or text <a href="tel:+18028840256">(802) 884-0256</a> for a custom quote.</p>
+ <div class="tohome-row"><a class="btn tohome" href="#home"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 9.5V21h5v-6h4v6h5V9.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>Back to main menu</a></div>
  </div>
 </section>
 
@@ -280,6 +286,7 @@ nav a:active{transform:translateY(2px);box-shadow:0 1px 0 #06125a}
    <div class="panel"><h3>Service &amp; repair</h3><p>If your heat pump is in need of service or repair, we've got you covered!</p><p style="margin:0">Call or text and tell us what's going on.</p></div>
   </div>
   <div class="ctabar"><b>Call or text today for service, or a FREE quote on installation.</b><a class="btn call" href="tel:+18028840256"><svg width="20" height="20"><use href="#phone"/></svg>(802) 884-0256</a></div>
+ <div class="tohome-row"><a class="btn tohome" href="#home"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 9.5V21h5v-6h4v6h5V9.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>Back to main menu</a></div>
  </div>
 </section>
 
@@ -291,6 +298,7 @@ nav a:active{transform:translateY(2px);box-shadow:0 1px 0 #06125a}
   <ul class="towns" id="towns"></ul>
   <p class="ask"><b>Don't see your town?</b> Give us a call. We may still be able to help!<a class="btn call" href="tel:+18028840256"><svg width="20" height="20"><use href="#phone"/></svg>(802) 884-0256</a></p>
   </div><img class="photo round" src="img/couple.jpg" alt="A happy couple relaxing on their couch under a mini split heat pump" style="width:100%"></div>
+ <div class="tohome-row"><a class="btn tohome" href="#home"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 9.5V21h5v-6h4v6h5V9.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>Back to main menu</a></div>
  </div>
 </section>
 
@@ -299,6 +307,7 @@ nav a:active{transform:translateY(2px);box-shadow:0 1px 0 #06125a}
   <h2 class="bn">Heat Pump Tips</h2>
   <p>Simple advice to keep your heat pump running well and answer common questions.</p>
   <div class="posts" id="posts"></div>
+ <div class="tohome-row"><a class="btn tohome" href="#home"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 9.5V21h5v-6h4v6h5V9.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>Back to main menu</a></div>
    </div>
 </section>
 
@@ -311,6 +320,7 @@ nav a:active{transform:translateY(2px);box-shadow:0 1px 0 #06125a}
    <div class="cbox"><p class="k">Email</p><p class="v em"><a href="mailto:nicksheatpumps@gmail.com">nicksheatpumps@gmail.com</a></p></div>
    <div class="cbox"><p class="k">Location</p><p class="v">Poultney, VT</p><p class="small" style="margin:6px 0 0">Find us on Facebook</p></div>
   </div>
+ <div class="tohome-row"><a class="btn tohome" href="#home"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 9.5V21h5v-6h4v6h5V9.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>Back to main menu</a></div>
  </div>
 </section>
 </main>
@@ -364,8 +374,10 @@ function route(){
  const cur=post?'tips':h;
  links.forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+cur));
  if(post){art.innerHTML=`<a class="back" href="#tips">← Back to all tips</a><span class="small">${post.tag}</span><h1>${post.title}</h1>${post.body}<p style="margin-top:2em"><a class="btn call" href="tel:+18028840256">Call or text (802) 884-0256</a></p>`;window.scrollTo(0,0);}
+ else if(h==='home'){window.scrollTo(0,0);}
  else{const el=document.getElementById(h);if(el)el.scrollIntoView();}
 }
+document.querySelectorAll('.tohome').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();if(location.hash==='#home')window.scrollTo(0,0);else location.hash='home';}));
 addEventListener('hashchange',route);route();
 }
 </script>
