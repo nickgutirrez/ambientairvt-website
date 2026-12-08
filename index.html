@@ -39,7 +39,7 @@ a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto}
 .band{padding:clamp(40px,6vw,80px) max(5vw,16px)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border-radius:999px;font:700 18px/1.2 "Open Sans",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn.call{background:var(--yel);color:#0f1a3d}.btn.call:hover{background:#ffe97f}
+.btn.call,.btn.call:visited,.btn.call:active{background:var(--yel);color:#0f1a3d;-webkit-text-fill-color:#0f1a3d}@media(hover:hover){.btn.call:hover{background:#ffe97f}}
 .btn.ghost{border-color:var(--royal);color:var(--royal)}.btn.ghost:hover{background:#1238c912}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
 .small{font-size:14px;color:var(--mute)}
@@ -177,6 +177,18 @@ nav a:active{transform:translateY(2px);box-shadow:0 1px 0 #06125a}
 .award img{width:130px;height:auto;border-radius:6px;flex:none;display:block}
 .award b{display:block;font:800 19px/1.2 Montserrat,sans-serif;color:var(--yel);margin-bottom:4px}
 .award small{color:#bbb;font-size:13px}
+
+/* mobile header: full-width yellow call bar */
+@media(max-width:600px){
+ .top{flex-wrap:wrap;justify-content:center;gap:8px}
+ .top .brand{width:100%;justify-content:center}
+ .top .btn.call{width:100%;min-height:50px;font-size:20px;padding:8px 12px;background:var(--yel)!important;box-shadow:0 3px 0 #c9a800}
+}
+/* "Don't see your town?" callout */
+.ask{max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;background:#fff;border:4px solid var(--yel);border-radius:24px;padding:16px 20px;font-size:20px;line-height:1.35;box-shadow:0 8px 24px #0a1f8625}
+.ask b{font:800 22px/1.2 Montserrat,sans-serif;color:var(--deep)}
+.ask .btn{margin-left:auto}
+@media(max-width:600px){.ask{font-size:18px}.ask .btn{width:100%;margin-left:0}}
 </style>
 </head>
 <body>
@@ -277,7 +289,7 @@ nav a:active{transform:translateY(2px);box-shadow:0 1px 0 #06125a}
   <div class="areas2"><div>
   <p>Based in Poultney, Vermont. Proudly serving:</p>
   <ul class="towns" id="towns"></ul>
-  <p class="small">Don't see your town? Give us a call. We may still be able to help.</p>
+  <p class="ask"><b>Don't see your town?</b> Give us a call. We may still be able to help!<a class="btn call" href="tel:+18028840256"><svg width="20" height="20"><use href="#phone"/></svg>(802) 884-0256</a></p>
   </div><img class="photo round" src="img/couple.jpg" alt="A happy couple relaxing on their couch under a mini split heat pump" style="width:100%"></div>
  </div>
 </section>
