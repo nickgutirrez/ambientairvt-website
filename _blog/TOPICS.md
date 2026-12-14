@@ -8,10 +8,9 @@ Reorder, add or remove topics freely. Notes under a topic are guidance for the w
 - [x] Rinsing your filters at home (`post-filters`, original)
 - [x] Keeping your heat pump happy in a Vermont winter (`post-winter`, original)
 - [x] A dedicated surge protector for your heat pump (`post-surge-protector`, 2026-12-14)
+- [x] Snow, ice and your outdoor unit (`post-snow-ice`, 2026-12-14)
 
 ## Up next
-- [ ] Snow, ice and your outdoor unit: stands, roof drip lines, and what not to do
-  - Go deeper than the existing winter post: mounting height, snow sliding off roofs, drip-edge ice, clearing safely, when ice buildup means a service call.
 - [ ] Mitsubishi Hyper-Heat: what to expect below zero
   - Rated capacity at 5°F and -13°F, how output changes in deep cold, backup heat advice. Check current Mitsubishi specs.
 - [ ] Daikin defrost cycles: why your unit steams and pauses
