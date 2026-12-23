@@ -189,6 +189,26 @@ nav a:active{transform:translateY(2px);box-shadow:0 1px 0 #06125a}
 .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:18px;border:5px solid #fff;box-shadow:0 8px 20px #0004}
 @media(max-width:600px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gallery img{border-width:3px;border-radius:12px}}
+/* computer alignment fixes */
+.hero .txt{align-self:center}
+.pic{align-items:stretch}
+.award{display:flex}
+.two{align-items:stretch}
+/* phone alignment fixes */
+@media(max-width:600px){
+ nav ul{align-items:stretch}
+ nav a,nav a:hover{height:100%;display:flex;align-items:center;justify-content:center;line-height:1.25}
+ .panel .photo{float:none!important;display:block;margin:0 auto 16px!important}
+ .panel .photo.round{width:120px!important}
+ .panel .photo:not(.round){width:100%!important;aspect-ratio:4/3;object-fit:cover}
+ .panel h3{text-align:center}
+ .oval{border-radius:36px;padding:26px 22px}
+ .ctabar{flex-direction:column;text-align:center;border-radius:28px;padding:22px 18px;justify-content:center}
+ .ctabar b{font-size:20px}
+ .ctabar .btn{width:100%}
+ .towns{gap:8px}.towns li{padding:10px 12px;font-size:15px;gap:6px}
+ .hero .txt{text-align:center}.hero .acts{justify-content:center}
+}
 /* back to main menu buttons */
 .tohome-row{display:flex;justify-content:center;margin-top:36px}
 .btn.tohome{background:var(--deep);color:#fff;border:3px solid #fff;box-shadow:0 4px 0 #06125a,0 8px 18px #0004;font-size:18px}
