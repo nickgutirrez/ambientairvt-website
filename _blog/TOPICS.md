@@ -9,10 +9,9 @@ Reorder, add or remove topics freely. Notes under a topic are guidance for the w
 - [x] Keeping your heat pump happy in a Vermont winter (`post-winter`, original)
 - [x] A dedicated surge protector for your heat pump (`post-surge-protector`, 2026-12-14)
 - [x] Snow, ice and your outdoor unit (`post-snow-ice`, 2026-12-14)
+- [x] Mitsubishi Hyper-Heat: what to expect below zero (`post-mitsubishi-hyper-heat`, 2026-12-21)
 
 ## Up next
-- [ ] Mitsubishi Hyper-Heat: what to expect below zero
-  - Rated capacity at 5°F and -13°F, how output changes in deep cold, backup heat advice. Check current Mitsubishi specs.
 - [ ] Daikin defrost cycles: why your unit steams and pauses
   - What defrost is, how long it lasts, the indoor unit pausing, when it is not normal.
 - [ ] What "inverter" means and why it saves you money
