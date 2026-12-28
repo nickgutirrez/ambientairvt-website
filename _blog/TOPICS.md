@@ -10,10 +10,9 @@ Reorder, add or remove topics freely. Notes under a topic are guidance for the w
 - [x] A dedicated surge protector for your heat pump (`post-surge-protector`, 2026-12-14)
 - [x] Snow, ice and your outdoor unit (`post-snow-ice`, 2026-12-14)
 - [x] Mitsubishi Hyper-Heat: what to expect below zero (`post-mitsubishi-hyper-heat`, 2026-12-21)
+- [x] Daikin defrost cycles: why your unit steams and pauses (`post-daikin-defrost`, 2026-12-28)
 
 ## Up next
-- [ ] Daikin defrost cycles: why your unit steams and pauses
-  - What defrost is, how long it lasts, the indoor unit pausing, when it is not normal.
 - [ ] What "inverter" means and why it saves you money
   - Plain-language explainer: variable speed compressor vs on/off, like cruise control vs stop-and-go; quieter, steadier temperature, lower bills, why set-and-leave matters with inverters.
 - [ ] Samsung remote and SmartThings features most owners never find
